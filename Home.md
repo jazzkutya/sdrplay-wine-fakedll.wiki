@@ -7,6 +7,8 @@ These are 2 wine fake-dll files (32 bit and 64 bit) that allows windows program 
 This is tested on Ubuntu 14.04 LTS and wine from the wine PPA: 
 https://launchpad.net/~ubuntu-wine/+archive/ubuntu/ppa
 
+# Before using this, you have to install the linux api from sdrplay.com.
+
 # How to use with HDSDR
 
 Download and run the Windows version of SDRPlay API Installer with wine.
