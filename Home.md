@@ -9,6 +9,8 @@ https://launchpad.net/~ubuntu-wine/+archive/ubuntu/ppa
 
 # Before using this, you have to install the linux api from sdrplay.com.
 
+# Please support opensource software development and also try CubicSDR http://cubicsdr.com/ This is developing quickly to be a nice SDR software.
+
 # How to use with HDSDR
 
 Download and run the Windows version of SDRPlay API Installer with wine.
