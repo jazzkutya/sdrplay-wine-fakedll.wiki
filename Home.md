@@ -1,0 +1,38 @@
+Welcome to the sdrplay-wine-fakedll wiki!
+
+Use SDRplay RSP with sdr-radio.com SDR Console and HDSDR on linux with wine.
+
+These are 2 wine fake-dll files (32 bit and 64 bit) that allows windows program running in wine to access the linux version of the SDRPlay API (the "driver").
+
+This is tested on Ubuntu 14.04 LTS and wine from the wine PPA: 
+https://launchpad.net/~ubuntu-wine/+archive/ubuntu/ppa
+
+# How to use with HDSDR
+
+Download and run the Windows version of SDRPlay API Installer with wine.
+
+Download and install HDSDR with wine.
+
+Download and run the SDRPlay EXTIO Installer (for Windows) for SDRPlay. In this installer go to the folder you installed HDSDR into and select HDSDR.exe
+
+Download my dll files: sdrplay-wine-fakedlls-ubuntu14.tar.bz2 from here: https://github.com/jazzkutya/sdrplay-wine-fakedll/releases
+
+Unpack the downloaded archive file. There are 2 DLL files, one 32bit and one 64bit. Both are named mir_sdr_api.dll. They are actually .so files (wine fake-dll files).
+
+Copy the 32bit dll file to Program Files/MiricsSDR/API/x86 inside your wine C: folder. This by default is .wine/drive_c so the full path will likely be 
+~/.wine/drive_c/Program Files/MiricsSDR/API/x86
+
+# How to use with SDRConsole
+
+Download and run the Windows version of SDRPlay API Installer with wine.
+
+Download and install sdr-radio.com SDRConsole with wine.
+
+Download winetricks from http://wiki.winehq.org/winetricks and install Visual C runtime with this command line 
+./winetricks -q vcrun2010
+
+Download my dll files: sdrplay-wine-fakedlls-ubuntu14.tar.bz2 from here: https://github.com/jazzkutya/sdrplay-wine-fakedll/releases
+
+Unpack the downloaded archive file. There are 2 DLL files, one 32bit and one 64bit. Both are named mir_sdr_api.dll. There are actually .so files (wine fake-dll files).
+
+In .wine/drive_c/Program Files/SDR-RADIO-PRO.com there is a mir_sdr_api.dll file installed by SDRConsole itself. Overwrite this with my 64 bit dll yo downloaded and extracted before.
