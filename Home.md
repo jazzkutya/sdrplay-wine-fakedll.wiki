@@ -39,4 +39,4 @@ Download my dll files: sdrplay-wine-fakedlls-ubuntu14.tar.bz2 from here: https:/
 
 Unpack the downloaded archive file. There are 2 DLL files, one 32bit and one 64bit. Both are named mir_sdr_api.dll. There are actually .so files (wine fake-dll files).
 
-In .wine/drive_c/Program Files/SDR-RADIO-PRO.com there is a mir_sdr_api.dll file installed by SDRConsole itself. Overwrite this with my 64 bit dll yo downloaded and extracted before.
+In .wine/drive_c/Program Files/SDR-RADIO-PRO.com there is a mir_sdr_api.dll file installed by SDRConsole itself. Overwrite this with my 64 bit dll you downloaded and extracted before.
