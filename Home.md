@@ -17,7 +17,7 @@ Download and run the Windows version of SDRPlay API Installer with wine.
 
 Download and install HDSDR with wine.
 
-Download and run the SDRPlay EXTIO Installer (for Windows) for SDRPlay. In this installer go to the folder you installed HDSDR into and select HDSDR.exe
+Download and run the SDRPlay EXTIO Installer (for Windows) for SDRPlay with wine. In this installer go to the folder you installed HDSDR into and select HDSDR.exe
 
 Download my dll files: sdrplay-wine-fakedlls-ubuntu14.tar.bz2 from here: https://github.com/jazzkutya/sdrplay-wine-fakedll/releases
 
