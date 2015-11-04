@@ -29,6 +29,7 @@ The linux SDRPlay API installer does not install 32 bit library on 64bit systems
 	vrm@zivatar:~/sw/mirics/package$ sudo mkdir /usr/local/lib/i386-linux-gnu
 	vrm@zivatar:~/sw/mirics/package$ sudo cp libmirsdrapi-rsp-i686-1.7.so /usr/local/lib/i386-linux-gnu
 	vrm@zivatar:~/sw/mirics/package$ sudo ln -s /usr/local/lib/i386-linux-gnu/libmirsdrapi-rsp-i686-1.7.so /usr/local/lib/i386-linux-gnu/libmirsdrapi-rsp.so
+    vrm@zivatar:~/sw/mirics/package$ sudo chmod 644 /usr/local/lib/i386-linux-gnu/libmirsdrapi-rsp-i686-1.7.so
 
 After this, as root, create file /etc/ld.so.conf.d/local32.conf with this one line:
 
