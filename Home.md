@@ -19,6 +19,23 @@ No part of any software by SDR-Radio.com Limited is included and distributed in 
 
 # How to use with HDSDR
 
+The linux SDRPlay API installer does not install 32 bit library on 64bit systems, you have to do this manually:
+
+	vrm@zivatar:~/sw/mirics$ ./SDRplay_RSP_MiricsAPI-1.9.run --noexec --keep
+	Creating directory package
+	Verifying archive integrity... All good.
+	Uncompressing SDRplay Mirics API Install Package V1.9  100%
+	vrm@zivatar:~/sw/mirics$ cd package/
+	vrm@zivatar:~/sw/mirics/package$ sudo mkdir /usr/local/lib/i386-linux-gnu
+	vrm@zivatar:~/sw/mirics/package$ sudo cp libmirsdrapi-rsp-i686-1.7.so /usr/local/lib/i386-linux-gnu
+	vrm@zivatar:~/sw/mirics/package$ sudo ln -s /usr/local/lib/i386-linux-gnu/libmirsdrapi-rsp-i686-1.7.so /usr/local/lib/i386-linux-gnu/libmirsdrapi-rsp.so
+
+After this, as root, create file /etc/ld.so.conf.d/local32.conf with this one line:
+
+/usr/local/lib/i386-linux-gnu
+
+And now run sudo ldconfig.
+
 Download and run the Windows version of SDRPlay API Installer with wine.
 
 Download and install HDSDR with wine.
