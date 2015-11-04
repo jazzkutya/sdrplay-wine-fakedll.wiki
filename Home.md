@@ -11,6 +11,12 @@ https://launchpad.net/~ubuntu-wine/+archive/ubuntu/ppa
 
 ## Please support opensource software development and also try CubicSDR http://cubicsdr.com/ This is developing quickly to be a nice SDR software.
 
+HDSDR by DG0JBJ and LC. HDSDR is based on Winrad by Alberto di Bene, I2PHD. No part of HDSDR is included and distributed in this GitHub repository.
+
+SDR-Radio.com SDRConsole is Copyright (C) 2015 by SDR-Radio.com Limited.
+SDR-Radio.com SDRConsole is available free of charge only for hobby users such as  radio amateurs and shortwave enthusiasts.
+No part of any software by SDR-Radio.com Limited is included and distributed in this GitHub repository.
+
 # How to use with HDSDR
 
 Download and run the Windows version of SDRPlay API Installer with wine.
