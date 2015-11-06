@@ -59,7 +59,7 @@ Download and run the Windows version of SDRPlay API Installer with wine.
 Download and install sdr-radio.com SDRConsole with wine.
 
 Download winetricks from http://wiki.winehq.org/winetricks and install Visual C runtime with this command line 
-./winetricks --force -q vcrun2010 
+./winetricks --force -q vcrun2010  
 (--force is needed because SDRConsole already installed a VC2010 runtime but winetricks is needed to properly install it on wine)
 
 Download my dll files: sdrplay-wine-fakedlls-ubuntu14.tar.bz2 from here: https://github.com/jazzkutya/sdrplay-wine-fakedll/releases
