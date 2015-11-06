@@ -7,6 +7,8 @@ These are 2 wine fake-dll files (32 bit and 64 bit) that allows windows program 
 This is tested on Ubuntu 14.04 LTS and wine from the wine PPA: 
 https://launchpad.net/~ubuntu-wine/+archive/ubuntu/ppa
 
+## Do not ask the authors of windows software for support. Running these programs is not supported by them. Open an issue here and I will try to help if I can.
+
 ## Before using this, you have to install the linux api from sdrplay.com.
 
 ## Please support opensource software development and also try CubicSDR http://cubicsdr.com/ This is developing quickly to be a nice SDR software.
