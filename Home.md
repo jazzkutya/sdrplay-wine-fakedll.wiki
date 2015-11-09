@@ -45,7 +45,7 @@ Download and install HDSDR with wine.
 
 Download and run the SDRPlay EXTIO Installer (for Windows) for SDRPlay with wine. In this installer go to the folder you installed HDSDR into and select HDSDR.exe
 
-Download my dll files: sdrplay-wine-fakedlls-ubuntu14.tar.bz2 from here: https://github.com/jazzkutya/sdrplay-wine-fakedll/releases/tag/v1.7.1
+Download my dll files: sdrplay-wine-fakedlls-ubuntu14-1.7.1.tar.bz2 from here: https://github.com/jazzkutya/sdrplay-wine-fakedll/releases/tag/v1.7.1
 
 Unpack the downloaded archive file. There are 2 DLL files, one 32bit and one 64bit. Both are named mir_sdr_api.dll. They are actually .so files (wine fake-dll files).
 
@@ -64,7 +64,7 @@ Download winetricks from http://wiki.winehq.org/winetricks and install Visual C 
 ./winetricks --force -q vcrun2010  
 (--force is needed because SDRConsole already installed a VC2010 runtime but winetricks is needed to properly install it on wine)
 
-Download my dll files: sdrplay-wine-fakedlls-ubuntu14.tar.bz2 from here: https://github.com/jazzkutya/sdrplay-wine-fakedll/releases/tag/v1.7.1
+Download my dll files: sdrplay-wine-fakedlls-ubuntu14-1.7.1.tar.bz2 from here: https://github.com/jazzkutya/sdrplay-wine-fakedll/releases/tag/v1.7.1
 
 Unpack the downloaded archive file. There are 2 DLL files, one 32bit and one 64bit. Both are named mir_sdr_api.dll. There are actually .so files (wine fake-dll files).
 
