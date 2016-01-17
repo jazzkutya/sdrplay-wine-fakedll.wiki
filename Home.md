@@ -21,21 +21,25 @@ No part of any software by SDR-Radio.com Limited is included and distributed in 
 
 # How to use with HDSDR
 
-The linux SDRPlay API installer does not install 32 bit library on 64bit systems, you have to do this manually:
+The linux SDRPlay API installer does not install 32 bit library on 64bit systems, you have to do this manually.
 
-	vrm@zivatar:~/sw/mirics$ ./SDRplay_RSP_MiricsAPI-1.9.run --noexec --keep
-	Creating directory package
-	Verifying archive integrity... All good.
-	Uncompressing SDRplay Mirics API Install Package V1.9  100%
-	vrm@zivatar:~/sw/mirics$ cd package/
-	vrm@zivatar:~/sw/mirics/package$ sudo mkdir /usr/local/lib/i386-linux-gnu
-	vrm@zivatar:~/sw/mirics/package$ sudo cp libmirsdrapi-rsp-i686-1.7.so /usr/local/lib/i386-linux-gnu
-	vrm@zivatar:~/sw/mirics/package$ sudo ln -s /usr/local/lib/i386-linux-gnu/libmirsdrapi-rsp-i686-1.7.so /usr/local/lib/i386-linux-gnu/libmirsdrapi-rsp.so
-    vrm@zivatar:~/sw/mirics/package$ sudo chmod 644 /usr/local/lib/i386-linux-gnu/libmirsdrapi-rsp-i686-1.7.so
+If you installed the 32bit libs earlier with these instructions you first need to do some clean up:
 
-After this, as root, create file /etc/ld.so.conf.d/local32.conf with this one line:
+        sudo rm -f /usr/local/lib/i386-linux-gnu/libmirsdrapi-rsp.so
+        sudo rm -f /usr/local/lib/i386-linux-gnu/libmir_sdr.so
 
-/usr/local/lib/i386-linux-gnu
+And then:
+
+	./SDRplay_RSP_MiricsAPI-1.9.4.run --noexec --keep
+	cd package/
+	sudo mkdir /usr/local/lib/i386-linux-gnu
+	sudo cp libmirsdrapi-rsp-i686-1.8.1.so /usr/local/lib/i386-linux-gnu
+	sudo ln -s /usr/local/lib/i386-linux-gnu/libmirsdrapi-rsp-i686-1.8.1.so /usr/local/lib/i386-linux-gnu/libmirsdrapi-rsp.so
+        sudo chmod 644 /usr/local/lib/i386-linux-gnu/libmirsdrapi-rsp-i686-1.8.1.so
+
+After this, as root, create file /etc/ld.so.conf.d/local32.conf with this one line (only if you did not do this earlier):
+
+    /usr/local/lib/i386-linux-gnu
 
 And now run sudo ldconfig.
 
@@ -45,7 +49,7 @@ Download and install HDSDR with wine.
 
 Download and run the SDRPlay EXTIO Installer (for Windows) for SDRPlay with wine. In this installer go to the folder you installed HDSDR into and select HDSDR.exe
 
-Download my dll files: sdrplay-wine-fakedlls-ubuntu14-1.7.1.tar.bz2 from here: https://github.com/jazzkutya/sdrplay-wine-fakedll/releases/tag/v1.7.1
+Download my dll files: sdrplay-wine-fakedlls-ubuntu14-1.8.1-0.tar.bz2 from here: https://github.com/jazzkutya/sdrplay-wine-fakedll/releases/tag/v1.8.1-0
 
 Unpack the downloaded archive file. There are 2 DLL files, one 32bit and one 64bit. Both are named mir_sdr_api.dll. They are actually .so files (wine fake-dll files).
 
@@ -64,7 +68,7 @@ Download winetricks from http://wiki.winehq.org/winetricks and install Visual C 
 ./winetricks --force -q vcrun2010  
 (--force is needed because SDRConsole already installed a VC2010 runtime but winetricks is needed to properly install it on wine)
 
-Download my dll files: sdrplay-wine-fakedlls-ubuntu14-1.7.1.tar.bz2 from here: https://github.com/jazzkutya/sdrplay-wine-fakedll/releases/tag/v1.7.1
+Download my dll files: sdrplay-wine-fakedlls-ubuntu14-1.8.1-0.tar.bz2 from here: https://github.com/jazzkutya/sdrplay-wine-fakedll/releases/tag/v1.8.1-0
 
 Unpack the downloaded archive file. There are 2 DLL files, one 32bit and one 64bit. Both are named mir_sdr_api.dll. There are actually .so files (wine fake-dll files).
 
