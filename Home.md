@@ -21,6 +21,8 @@ No part of any software by SDR-Radio.com Limited is included and distributed in 
 
 # How to use with HDSDR
 
+To upgrade the SDRPlay API do all these steps again after the basic install of the sdrplay package, except the steps that say to skip.
+
 The linux SDRPlay API installer does not install 32 bit library on 64bit systems, you have to do this manually.
 
 If you installed the 32bit libs earlier with these instructions you first need to do some clean up:
@@ -37,7 +39,7 @@ And then:
 	sudo ln -s /usr/local/lib/i386-linux-gnu/libmirsdrapi-rsp-i686-1.8.1.so /usr/local/lib/i386-linux-gnu/libmirsdrapi-rsp.so
         sudo chmod 644 /usr/local/lib/i386-linux-gnu/libmirsdrapi-rsp-i686-1.8.1.so
 
-After this, as root, create file /etc/ld.so.conf.d/local32.conf with this one line (only if you did not do this earlier):
+After this, as root, create file /etc/ld.so.conf.d/local32.conf with this one line. **Only if you did not do this earlier**.:
 
     /usr/local/lib/i386-linux-gnu
 
@@ -45,7 +47,7 @@ And now run sudo ldconfig.
 
 Download and run the Windows version of SDRPlay API Installer with wine.
 
-Download and install HDSDR with wine.
+Download and install HDSDR with wine. **Skip this if you are just upgrading the SDRPlay API.**
 
 Download and run the SDRPlay EXTIO Installer (for Windows) for SDRPlay with wine. In this installer go to the folder you installed HDSDR into and select HDSDR.exe
 
