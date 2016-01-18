@@ -21,7 +21,7 @@ No part of any software by SDR-Radio.com Limited is included and distributed in 
 
 # How to use with HDSDR
 
-To upgrade the SDRPlay API do all these steps again after the basic install of the sdrplay package, except the steps that say to skip.
+**To upgrade the SDRPlay API do all these steps again after the basic install of the sdrplay package, except the steps that say to skip.**
 
 The linux SDRPlay API installer does not install 32 bit library on 64bit systems, you have to do this manually.
 
