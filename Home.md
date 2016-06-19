@@ -19,7 +19,7 @@ SDR-Radio.com SDRConsole is Copyright (C) 2015 by SDR-Radio.com Limited.
 SDR-Radio.com SDRConsole is available free of charge only for hobby users such as  radio amateurs and shortwave enthusiasts.  
 No part of any software by SDR-Radio.com Limited is included and distributed in this GitHub repository.
 
-# How to use with HDSDR (also work for SDRuno with extio, crippled functinality: max 1MHz sample rate, use low IF)
+# How to use with HDSDR (also works for SDRuno with extio, crippled functinality: max 1MHz sample rate, use low IF in EXTIO)
 
 **To upgrade the SDRPlay API do all these steps again after the basic install of the sdrplay package, except the steps that say to skip.**
 
